@@ -1,0 +1,20 @@
+{
+  "name": "stone-layout-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1 --port 5180",
+    "verify": "esbuild scripts/verify-continuity.ts --bundle --platform=node --format=esm --outfile=tmp-verify/verify.mjs && node tmp-verify/verify.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "esbuild": "^0.25.0",
+    "puppeteer-core": "^23.11.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
